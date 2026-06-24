@@ -1,0 +1,11 @@
+{
+  "id": "rising-climax",
+  "name": "Rising climax",
+  "enabled": true,
+  "targetRoleId": "lead",
+  "pitchExpression": "pitch + if(tension > 0.78, 12, 0)",
+  "velocityExpression": "clamp(velocity + tension * 18, 1, 127)",
+  "durationExpression": "duration",
+  "gateExpression": "if(random < 0.96, 1, 0)",
+  "parameters": {}
+}

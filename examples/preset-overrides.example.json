@@ -1,0 +1,22 @@
+[
+  {
+    "presetKey": "replace-with-key-from-list-soundfont-presets",
+    "family": "synthPad",
+    "addTags": ["warm", "atmospheric", "sustaining"],
+    "removeTags": ["very-bright"],
+    "suggestedLowNote": 36,
+    "suggestedHighNote": 103,
+    "isEnabled": true,
+    "isFavorite": true,
+    "isExcluded": false,
+    "timbre": {
+      "attack": 0.28,
+      "sustain": 0.84,
+      "brightness": 0.42,
+      "density": 0.68,
+      "percussiveness": 0.12,
+      "pitchStability": 0.94,
+      "confidence": 1.0
+    }
+  }
+]

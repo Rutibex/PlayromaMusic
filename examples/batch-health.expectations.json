@@ -1,0 +1,20 @@
+[
+  {
+    "styleId": "*",
+    "metric": "failureRate",
+    "minimum": 0.0,
+    "maximum": 0.0
+  },
+  {
+    "styleId": "*",
+    "metric": "meanNotesPerBeat",
+    "minimum": 0.01,
+    "maximum": 32.0
+  },
+  {
+    "styleId": "*",
+    "metric": "meanVelocity",
+    "minimum": 1.0,
+    "maximum": 127.0
+  }
+]

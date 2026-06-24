@@ -1,0 +1,86 @@
+{
+  "id": "reference-blueprint-example",
+  "name": "Minimal Reference Blueprint Example",
+  "version": 1,
+  "source": {
+    "sourceFingerprint": "example-only",
+    "fileName": "example.mid",
+    "title": "Example",
+    "ticksPerQuarterNote": 960,
+    "trackCount": 4,
+    "noteCount": 256,
+    "barCount": 16,
+    "primaryTempo": 112.0,
+    "meterNumerator": 4,
+    "meterDenominator": 4
+  },
+  "form": {
+    "totalBars": 16,
+    "sections": [
+      { "id": "a1", "label": "A", "familyId": "family-a", "kind": "verse", "startBar": 0, "lengthBars": 8, "energy": 0.45, "density": 2.0, "meanPitch": 60, "meanVelocity": 76, "boundaryConfidence": 0.8 },
+      { "id": "b1", "label": "B", "familyId": "family-b", "kind": "chorus", "startBar": 8, "lengthBars": 8, "energy": 0.80, "density": 3.2, "meanPitch": 66, "meanVelocity": 92, "boundaryConfidence": 0.9 }
+    ],
+    "families": [
+      { "id": "family-a", "label": "A", "sectionIds": ["a1"], "internalSimilarity": 1.0 },
+      { "id": "family-b", "label": "B", "sectionIds": ["b1"], "internalSimilarity": 1.0 }
+    ],
+    "boundaryConfidence": 0.85,
+    "repetitionConfidence": 0.5
+  },
+  "harmony": {
+    "globalKeyRoot": "c",
+    "globalScale": "major",
+    "events": [
+      { "id": "h1", "startBar": 0, "lengthBeats": 16, "rootPitchClass": 0, "quality": "major", "scaleDegree": 0, "function": "tonic", "pitchClasses": [0,4,7], "romanNumeral": "I", "tension": 0.2, "confidence": 0.9 },
+      { "id": "h2", "startBar": 4, "lengthBeats": 16, "rootPitchClass": 7, "quality": "dominantSeventh", "scaleDegree": 4, "function": "dominant", "pitchClasses": [7,11,2,5], "romanNumeral": "V7", "tension": 0.72, "confidence": 0.9 },
+      { "id": "h3", "startBar": 8, "lengthBeats": 32, "rootPitchClass": 0, "quality": "major", "scaleDegree": 0, "function": "tonic", "cadence": "authentic", "pitchClasses": [0,4,7], "romanNumeral": "I", "tension": 0.25, "confidence": 0.9 }
+    ],
+    "cadenceBars": [7,15],
+    "meanChangesPerBar": 0.1875,
+    "confidence": 0.9
+  },
+  "motifs": { "motifs": [], "preferredIntervals": [2,2,-1], "preferredRhythmUnits": [2,2,2,4], "meanPhraseLengthBeats": 4, "confidence": 0.5 },
+  "rhythm": { "stepsPerBar": 16, "swingRatio": 0.5, "syncopation": 0.25, "meanNotesPerBeat": 1.5, "roleGrooves": [], "commonDurationUnits": [2,4], "fillBars": [7,15], "confidence": 0.7 },
+  "arrangement": { "sections": [], "meanActiveRoles": 4, "sectionContrast": 0.6, "confidence": 0.7 },
+  "instrumentation": { "tracks": [], "meanEnsembleSize": 4, "confidence": 0.6 },
+  "performance": { "meanVelocity": 82, "velocityDeviation": 10, "meanDurationRatio": 0.8, "timingDeviationTicks": 8, "confidence": 0.7 },
+  "tension": { "points": [], "climaxBar": 14, "climaxStrength": 0.85, "resolutionStrength": 0.55, "confidence": 0.6 },
+  "confidence": { "overall": 0.7, "roles": 0.6, "form": 0.85, "harmony": 0.9, "motifs": 0.5, "rhythm": 0.7, "arrangement": 0.7, "performance": 0.7 },
+  "originalitySignature": { "quantizationTicks": 120, "exactNoteTokens": [], "intervalNGrams": [], "rhythmNGrams": [], "chordTokens": ["0","4","0"], "motifContourTokens": [] },
+  "generation": {
+    "mode": "inspiredBy",
+    "originalityPolicy": "avoidDirectQuotation",
+    "targetStyleId": "pop-modern",
+    "instrumentationPolicy": "modeDefault",
+    "replaceInstrumentation": true,
+    "allowTempoMutation": true,
+    "allowMeterMutation": false,
+    "allowKeyMutation": true,
+    "candidateCount": 12,
+    "preservation": {
+      "form": 0.85,
+      "sectionLengths": 0.8,
+      "harmony": 0.55,
+      "harmonicRhythm": 0.7,
+      "groove": 0.65,
+      "motifContour": 0.35,
+      "motifRhythm": 0.45,
+      "arrangement": 0.8,
+      "instrumentation": 0.85,
+      "performance": 0.55,
+      "tension": 0.8
+    },
+    "originality": {
+      "maximumExactNoteOverlap": 0.08,
+      "maximumIntervalNGramOverlap": 0.32,
+      "maximumRhythmNGramOverlap": 0.45,
+      "maximumMotifContourSimilarity": 0.74,
+      "maximumChordProgressionOverlap": 0.68,
+      "intervalNGramSize": 4,
+      "rhythmNGramSize": 4,
+      "maximumRepairPasses": 5
+    }
+  },
+  "styleHints": ["pop-modern"],
+  "observations": ["This compact file demonstrates the reference-blueprint schema; analyze a real MIDI for complete role, groove, arrangement, and tension data."]
+}

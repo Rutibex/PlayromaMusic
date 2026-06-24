@@ -1,0 +1,38 @@
+[
+  {
+    "styleId": "*",
+    "metric": "failureRate",
+    "minimum": 0.0,
+    "maximum": 0.0
+  },
+  {
+    "styleId": "*",
+    "metric": "presetCoverageRatio",
+    "minimum": 0.001,
+    "maximum": 1.0
+  },
+  {
+    "styleId": "*",
+    "metric": "meanUniquePresetsPerSong",
+    "minimum": 2.0,
+    "maximum": 64.0
+  },
+  {
+    "styleId": "*",
+    "metric": "meanDuplicatePresetRate",
+    "minimum": 0.0,
+    "maximum": 0.9
+  },
+  {
+    "styleId": "*",
+    "metric": "meanTimbralDiversity",
+    "minimum": 0.0,
+    "maximum": 1.0
+  },
+  {
+    "styleId": "*",
+    "metric": "meanRegisterCollisionRate",
+    "minimum": 0.0,
+    "maximum": 1.0
+  }
+]

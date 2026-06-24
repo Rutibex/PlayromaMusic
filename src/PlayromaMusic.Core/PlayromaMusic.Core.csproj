@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Engine-independent song model, music theory, persistence, orchestration contracts, validation, and reference-analysis blueprints.</Description>
+  </PropertyGroup>
+</Project>

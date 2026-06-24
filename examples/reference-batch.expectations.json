@@ -1,0 +1,10 @@
+{
+  "maximumFailureRate": 0.05,
+  "minimumMeanStructuralMatch": 0.45,
+  "minimumMeanGrooveMatch": 0.25,
+  "minimumMeanArrangementMatch": 0.30,
+  "minimumMeanNovelty": 0.40,
+  "maximumMeanExactNoteOverlap": 0.15,
+  "maximumMeanIntervalNGramOverlap": 0.50,
+  "minimumOriginalityPassRate": 0.70
+}

@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Structured, algorithmic, style-driven, orchestration, and reference-descendant generation engines.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PlayromaMusic.Core\PlayromaMusic.Core.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\..\StylePacks\**\*.json" Link="StylePacks\%(RecursiveDir)%(Filename)%(Extension)" />
+    <None Include="..\..\StylePacks\**\*.json" Link="StylePacks\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
